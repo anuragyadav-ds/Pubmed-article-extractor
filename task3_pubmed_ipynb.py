@@ -1,8 +1,6 @@
 """
-Task 3: PubMed Article Extractor
-Python Developer Internship – Prognica Labs
+PubMed Article Extractor
 
-Author: Anurag Yadav
 """
 
 # Installing required libraries
